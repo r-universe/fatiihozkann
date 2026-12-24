@@ -1,9 +1,10 @@
 {
   "id": 196836839,
   "created_at": "2026-12-24T05:39:34.000Z",
-  "repository_selection": "all",
+  "repository_selection": "selected",
   "permissions": {
     "metadata": "read",
     "statuses": "write"
-  }
+  },
+  "repositories": ["fatiihozkann.r-universe.dev"]
 }
